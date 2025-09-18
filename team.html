@@ -1,8 +1,42 @@
-<!doctype html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>摄影团队 - 偶来之路</title><script src="https://cdn.tailwindcss.com"></script></head>
-<body class="antialiased text-gray-800">
-<header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow z-40"><div class="max-w-6xl mx-auto flex justify-between items-center p-4"><a href="index.html" class="font-semibold">偶来之路</a><nav class="hidden md:flex gap-6 text-sm"><a href="index.html">首页</a><a href="about.html">关于</a><a href="packages.html">套系</a><a href="gallery.html">画廊</a><a href="booking.html">预订</a><a href="contact.html">联系</a></nav></div></header>
-<main class="mt-20 max-w-6xl mx-auto px-6 py-12"><h1 class="text-3xl font-bold">摄影团队</h1><div class="grid md:grid-cols-3 gap-6 mt-6"><div class="p-4 bg-white shadow rounded text-center"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200" class="mx-auto rounded-full h-28 w-28 object-cover"><h2 class="mt-3 font-semibold">李娜</h2><p class="text-sm text-gray-600">主摄影师，擅长自然光人像。</p></div><div class="p-4 bg-white shadow rounded text-center"><img src="https://images.unsplash.com/photo-1545996124-1b2a3d3f9b4c?auto=format&fit=crop&w=200" class="mx-auto rounded-full h-28 w-28 object-cover"><h2 class="mt-3 font-semibold">金东旭</h2><p class="text-sm text-gray-600">景观摄影，擅长日出与大景。</p></div><div class="p-4 bg-white shadow rounded text-center"><img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=200" class="mx-auto rounded-full h-28 w-28 object-cover"><h2 class="mt-3 font-semibold">张晨</h2><p class="text-sm text-gray-600">后期修图师，负责成片风格。</p></div></div></main>
-<footer class="bg-white py-6 text-center text-sm text-gray-600">© <span id="year-team"></span> 偶来之路</footer><script>document.getElementById('year-team').textContent=new Date().getFullYear();</script>
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>摄影团队 - 偶来之路</title><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="antialiased text-gray-800"><header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow z-40">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <a href="index.html" class="flex items-center gap-2">
+      <div class="w-10 h-10 bg-gradient-to-br from-pink-500 to-yellow-400 rounded-full flex items-center justify-center text-white font-bold">偶</div>
+      <span class="font-semibold">偶来之路</span>
+    </a>
+    <nav class="hidden md:flex gap-6 text-sm">
+      <a href="about.html">关于</a>
+      <a href="packages.html">套系</a>
+      <a href="gallery.html">画廊</a>
+      <a href="team.html">团队</a>
+      <a href="booking.html">预订</a>
+      <a href="contact.html">联系</a>
+    </nav>
+    <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">☰</button>
+  </div>
+  <div id="menu" class="hidden md:hidden flex-col bg-white border-t px-4 py-2">
+    <a href="about.html" class="py-2">关于</a>
+    <a href="packages.html" class="py-2">套系</a>
+    <a href="gallery.html" class="py-2">画廊</a>
+    <a href="team.html" class="py-2">团队</a>
+    <a href="booking.html" class="py-2">预订</a>
+    <a href="contact.html" class="py-2">联系</a>
+  </div>
+</header>
+<main class="mt-20 max-w-6xl mx-auto px-6 py-12"><h1 class="text-3xl font-bold">摄影团队</h1>
+<div class="grid md:grid-cols-3 gap-6 mt-6">
+<div class="p-4 bg-white shadow rounded text-center"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200" class="mx-auto rounded-full h-28 w-28 object-cover"><h2 class="mt-3 font-semibold">李娜</h2><p class="text-sm text-gray-600">主摄影师，擅长自然光人像。</p></div>
+<div class="p-4 bg-white shadow rounded text-center"><img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=200" class="mx-auto rounded-full h-28 w-28 object-cover"><h2 class="mt-3 font-semibold">张伟</h2><p class="text-sm text-gray-600">摄影助理，熟悉济州岛景点。</p></div>
+<div class="p-4 bg-white shadow rounded text-center"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=200" class="mx-auto rounded-full h-28 w-28 object-cover"><h2 class="mt-3 font-semibold">韩雪</h2><p class="text-sm text-gray-600">造型师，提供妆发服务。</p></div>
+</div></main>
+<footer class="bg-white py-6 text-center text-sm text-gray-600">© <span id="year-team"></span> 偶来之路</footer>
+<script>document.getElementById('year-team').textContent=new Date().getFullYear();</script><script>
+  document.getElementById("menu-btn").addEventListener("click", function() {
+    const menu = document.getElementById("menu");
+    menu.classList.toggle("hidden");
+  });
+</script>
 </body></html>
